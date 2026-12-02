@@ -1,0 +1,10 @@
+{
+  "client_id": "https://raw.githubusercontent.com/yonatan-shorani/clarityq-mcp-client/main/tableau-yonatan.json",
+  "client_name": "ClarityQ",
+  "redirect_uris": [
+    "https://yonatan-app.clarityq.org/api/v1/integrations/mcp/oauth/callback"
+  ],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none"
+}
